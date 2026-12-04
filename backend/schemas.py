@@ -1,4 +1,5 @@
 from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict
 
 class RecipeCreate(BaseModel):
     name: str
@@ -13,8 +14,6 @@ class RecipeOut(RecipeCreate):
 
     class Config:
         from_attributes = True
-
-from pydantic import BaseModel, ConfigDict
 
 class UserCreate(BaseModel):
     username: str
