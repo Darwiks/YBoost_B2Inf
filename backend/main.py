@@ -2,11 +2,15 @@ from fastapi import FastAPI, Depends, HTTPException
 from sqlalchemy.orm import Session
 
 import models, schemas
+import auth
 from database import engine, get_db
 
 models.Base.metadata.create_all(bind=engine)  # crée les tables
 
 app = FastAPI(title="Recettes du monde")
+
+app.include_router(auth.router)
+
 
 @app.post("/recipes", response_model=schemas.RecipeOut)
 def create_recipe(recipe: schemas.RecipeCreate, db: Session = Depends(get_db)):
@@ -26,3 +30,11 @@ def get_recipe(recipe_id: int, db: Session = Depends(get_db)):
     if not recipe:
         raise HTTPException(status_code=404, detail="Recette introuvable")
     return recipe
+
+@app.post("/recipes", response_model=schemas.RecipeOut)
+def create_recipe(
+    recipe: schemas.RecipeCreate,
+    db: Session = Depends(get_db),
+    current_user: models.User = Depends(auth.get_current_user),  # route protégée
+):
+    ...
