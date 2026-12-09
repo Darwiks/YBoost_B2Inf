@@ -1,4 +1,5 @@
 from fastapi import FastAPI, Depends, HTTPException
+from sqlalchemy import or_
 from sqlalchemy.orm import Session
 
 import auth
@@ -25,8 +26,35 @@ def create_recipe(
 
 
 @app.get("/recipes", response_model=list[schemas.RecipeOut])
-def list_recipes(db: Session = Depends(get_db)):
-    return db.query(models.Recipe).all()
+def list_recipes(
+    q: str | None = None,
+    country: str | None = None,
+    dish_type: str | None = None,
+    diet: str | None = None,
+    db: Session = Depends(get_db),
+):
+    query = db.query(models.Recipe)
+
+    # Recherche texte : le mot peut être dans le nom, les ingrédients ou le pays
+    if q:
+        pattern = f"%{q}%"
+        query = query.filter(
+            or_(
+                models.Recipe.name.ilike(pattern),
+                models.Recipe.ingredients.ilike(pattern),
+                models.Recipe.country.ilike(pattern),
+            )
+        )
+
+    # Filtres : chacun est optionnel et ils se cumulent (ET)
+    if country:
+        query = query.filter(models.Recipe.country.ilike(country))
+    if dish_type:
+        query = query.filter(models.Recipe.dish_type.ilike(dish_type))
+    if diet:
+        query = query.filter(models.Recipe.diet.ilike(diet))
+
+    return query.all()
 
 
 @app.get("/recipes/{recipe_id}", response_model=schemas.RecipeOut)
