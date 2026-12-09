@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Soupe à l'oignon gratinée",
+    "country": "France",
+    "dish_type": "entrée",
+    "diet": null,
+    "ingredients": "800 g d'oignons, 50 g de beurre, 1 L de bouillon de bœuf, 1 verre de vin blanc, 4 tranches de pain, 150 g de gruyère râpé, sel, poivre",
+    "steps": "1. Émincer les oignons et les faire revenir 30 minutes à feu doux dans le beurre jusqu'à ce qu'ils soient dorés. 2. Déglacer au vin blanc puis verser le bouillon. 3. Laisser mijoter 20 minutes, saler et poivrer. 4. Verser dans des bols, poser une tranche de pain et le gruyère. 5. Gratiner 5 minutes au four."
+  },
+  {
+    "name": "Ratatouille",
+    "country": "France",
+    "dish_type": "plat",
+    "diet": "vegan",
+    "ingredients": "2 aubergines, 2 courgettes, 2 poivrons, 4 tomates, 1 oignon, 3 gousses d'ail, 4 c. à soupe d'huile d'olive, thym, sel, poivre",
+    "steps": "1. Couper tous les légumes en dés. 2. Faire revenir l'oignon et l'ail dans l'huile d'olive. 3. Ajouter les aubergines et les poivrons puis cuire 10 minutes. 4. Ajouter les courgettes, les tomates et le thym. 5. Laisser mijoter 40 minutes à couvert en remuant de temps en temps."
+  },
+  {
+    "name": "Crème brûlée",
+    "country": "France",
+    "dish_type": "dessert",
+    "diet": "végétarien",
+    "ingredients": "50 cl de crème liquide entière, 5 jaunes d'œufs, 80 g de sucre, 1 gousse de vanille, cassonade pour caraméliser",
+    "steps": "1. Chauffer la crème avec la vanille fendue. 2. Fouetter les jaunes avec le sucre. 3. Verser la crème chaude sur les jaunes en mélangeant. 4. Répartir dans des ramequins et cuire 40 minutes à 100 °C. 5. Laisser refroidir puis réfrigérer 4 heures. 6. Saupoudrer de cassonade et caraméliser au chalumeau."
+  },
+  {
+    "name": "Quiche lorraine",
+    "country": "France",
+    "dish_type": "plat",
+    "diet": null,
+    "ingredients": "1 pâte brisée, 200 g de lardons, 3 œufs, 20 cl de crème fraîche, 20 cl de lait, noix de muscade, sel, poivre",
+    "steps": "1. Étaler la pâte dans un moule et la piquer à la fourchette. 2. Faire dorer les lardons à la poêle. 3. Battre les œufs avec la crème, le lait, la muscade, le sel et le poivre. 4. Répartir les lardons sur la pâte et verser l'appareil. 5. Cuire 35 minutes à 180 °C."
+  },
+  {
+    "name": "Bruschetta à la tomate",
+    "country": "Italie",
+    "dish_type": "entrée",
+    "diet": "vegan",
+    "ingredients": "8 tranches de pain de campagne, 4 tomates mûres, 2 gousses d'ail, 1 bouquet de basilic, 4 c. à soupe d'huile d'olive, sel, poivre",
+    "steps": "1. Couper les tomates en petits dés et les mélanger avec le basilic ciselé, l'huile d'olive, le sel et le poivre. 2. Griller les tranches de pain. 3. Frotter chaque tranche avec une gousse d'ail. 4. Garnir de tomates et servir aussitôt."
+  },
+  {
+    "name": "Spaghetti alla carbonara",
+    "country": "Italie",
+    "dish_type": "plat",
+    "diet": null,
+    "ingredients": "400 g de spaghetti, 150 g de guanciale ou de lardons, 4 jaunes d'œufs, 1 œuf entier, 80 g de pecorino râpé, poivre noir",
+    "steps": "1. Faire cuire les pâtes dans de l'eau salée. 2. Faire dorer le guanciale à la poêle sans matière grasse. 3. Mélanger les œufs, le pecorino et beaucoup de poivre. 4. Égoutter les pâtes en gardant un peu d'eau de cuisson et les verser dans la poêle hors du feu. 5. Ajouter le mélange aux œufs avec un peu d'eau de cuisson et remuer pour obtenir une sauce crémeuse."
+  },
+  {
+    "name": "Risotto aux champignons",
+    "country": "Italie",
+    "dish_type": "plat",
+    "diet": "végétarien",
+    "ingredients": "300 g de riz arborio, 300 g de champignons de Paris, 1 oignon, 1 L de bouillon de légumes, 1 verre de vin blanc, 40 g de beurre, 60 g de parmesan râpé, sel, poivre",
+    "steps": "1. Faire revenir l'oignon haché dans la moitié du beurre. 2. Ajouter les champignons émincés et cuire 5 minutes. 3. Ajouter le riz et le nacrer 2 minutes puis verser le vin blanc. 4. Ajouter le bouillon chaud louche par louche en remuant, pendant environ 18 minutes. 5. Hors du feu, incorporer le reste du beurre et le parmesan."
+  },
+  {
+    "name": "Tiramisu",
+    "country": "Italie",
+    "dish_type": "dessert",
+    "diet": "végétarien",
+    "ingredients": "250 g de mascarpone, 3 œufs, 80 g de sucre, 200 g de biscuits à la cuillère, 25 cl de café fort refroidi, cacao amer en poudre",
+    "steps": "1. Séparer les blancs des jaunes. 2. Fouetter les jaunes avec le sucre puis incorporer le mascarpone. 3. Monter les blancs en neige et les incorporer délicatement. 4. Tremper rapidement les biscuits dans le café et en tapisser un plat. 5. Recouvrir de crème puis alterner avec une seconde couche. 6. Réfrigérer 6 heures et saupoudrer de cacao avant de servir."
+  },
+  {
+    "name": "Tortilla española",
+    "country": "Espagne",
+    "dish_type": "plat",
+    "diet": "sans gluten",
+    "ingredients": "6 œufs, 500 g de pommes de terre, 1 oignon, 15 cl d'huile d'olive, sel",
+    "steps": "1. Éplucher et couper les pommes de terre en fines lamelles, émincer l'oignon. 2. Les faire confire à feu moyen dans l'huile d'olive pendant 15 minutes. 3. Les égoutter et les mélanger aux œufs battus et salés. 4. Verser dans une poêle huilée et cuire 5 minutes. 5. Retourner la tortilla avec une assiette et cuire encore 4 minutes."
+  },
+  {
+    "name": "Gaspacho andalou",
+    "country": "Espagne",
+    "dish_type": "entrée",
+    "diet": "vegan",
+    "ingredients": "1 kg de tomates mûres, 1 concombre, 1 poivron vert, 1 gousse d'ail, 1 tranche de pain rassis, 5 c. à soupe d'huile d'olive, 2 c. à soupe de vinaigre de xérès, sel",
+    "steps": "1. Couper les légumes en morceaux. 2. Faire tremper le pain dans un peu d'eau. 3. Mixer tous les ingrédients jusqu'à obtenir une soupe lisse. 4. Passer au tamis, rectifier l'assaisonnement. 5. Réfrigérer au moins 3 heures et servir très frais."
+  },
+  {
+    "name": "Paella aux fruits de mer",
+    "country": "Espagne",
+    "dish_type": "plat",
+    "diet": "sans gluten",
+    "ingredients": "400 g de riz bomba, 300 g de crevettes, 300 g de moules, 200 g de calamars, 1 poivron rouge, 3 tomates, 1 L de bouillon de poisson, 1 pincée de safran, 4 c. à soupe d'huile d'olive, sel",
+    "steps": "1. Faire revenir les calamars et le poivron dans l'huile d'olive. 2. Ajouter les tomates râpées et cuire 5 minutes. 3. Ajouter le riz puis le bouillon chaud avec le safran. 4. Cuire 10 minutes sans remuer. 5. Disposer les crevettes et les moules sur le riz et cuire encore 8 minutes. 6. Laisser reposer 5 minutes avant de servir."
+  },
+  {
+    "name": "Churros au chocolat",
+    "country": "Espagne",
+    "dish_type": "dessert",
+    "diet": "végétarien",
+    "ingredients": "250 g de farine, 50 cl d'eau, 1 pincée de sel, huile de friture, sucre, 200 g de chocolat noir, 20 cl de lait",
+    "steps": "1. Porter l'eau salée à ébullition puis verser la farine d'un coup en mélangeant. 2. Mettre la pâte dans une poche à douille cannelée. 3. Former des bâtonnets dans l'huile chaude et les frire jusqu'à ce qu'ils soient dorés. 4. Les rouler dans le sucre. 5. Faire fondre le chocolat dans le lait chaud pour la sauce d'accompagnement."
+  },
+  {
+    "name": "Maki au concombre",
+    "country": "Japon",
+    "dish_type": "entrée",
+    "diet": "vegan",
+    "ingredients": "300 g de riz à sushi, 4 feuilles de nori, 1 concombre, 4 c. à soupe de vinaigre de riz, 1 c. à soupe de sucre, 1 c. à café de sel, sauce soja",
+    "steps": "1. Cuire le riz puis l'assaisonner avec le vinaigre, le sucre et le sel. 2. Laisser refroidir. 3. Couper le concombre en bâtonnets. 4. Étaler le riz sur une feuille de nori en laissant un bord libre. 5. Poser le concombre au centre et rouler avec une natte en bambou. 6. Couper en rondelles et servir avec la sauce soja."
+  },
+  {
+    "name": "Ramen au poulet",
+    "country": "Japon",
+    "dish_type": "plat",
+    "diet": null,
+    "ingredients": "200 g de nouilles ramen, 1 L de bouillon de poulet, 2 c. à soupe de sauce soja, 1 c. à soupe de miso, 2 filets de poulet, 2 œufs, 2 oignons nouveaux, 1 feuille de nori",
+    "steps": "1. Cuire les œufs 7 minutes dans l'eau bouillante puis les écaler. 2. Poêler les filets de poulet et les trancher. 3. Chauffer le bouillon avec la sauce soja et le miso. 4. Cuire les nouilles selon les indications du paquet. 5. Servir les nouilles dans des bols avec le bouillon, le poulet, les œufs coupés en deux, les oignons et le nori."
+  },
+  {
+    "name": "Mochi à la pâte de haricots rouges",
+    "country": "Japon",
+    "dish_type": "dessert",
+    "diet": "vegan",
+    "ingredients": "150 g de farine de riz gluant, 20 cl d'eau, 50 g de sucre, fécule de maïs, 150 g de pâte de haricots rouges (anko)",
+    "steps": "1. Mélanger la farine, l'eau et le sucre dans un bol. 2. Cuire au micro-ondes 2 minutes puis mélanger et recuire 1 minute. 3. Étaler la pâte sur un plan fariné à la fécule. 4. Découper des disques. 5. Placer une boule d'anko au centre de chaque disque et refermer."
+  },
+  {
+    "name": "Guacamole",
+    "country": "Mexique",
+    "dish_type": "entrée",
+    "diet": "vegan",
+    "ingredients": "3 avocats mûrs, 1 tomate, 1/2 oignon rouge, 1 citron vert, 1 piment, 1 bouquet de coriandre, sel",
+    "steps": "1. Écraser la chair des avocats à la fourchette. 2. Ajouter l'oignon, la tomate et le piment finement hachés. 3. Ajouter le jus du citron vert, la coriandre ciselée et le sel. 4. Mélanger et servir avec des chips de maïs."
+  },
+  {
+    "name": "Chili con carne",
+    "country": "Mexique",
+    "dish_type": "plat",
+    "diet": "sans gluten",
+    "ingredients": "500 g de bœuf haché, 400 g de haricots rouges, 400 g de tomates concassées, 1 oignon, 2 gousses d'ail, 1 poivron, 2 c. à café de paprika, 1 c. à café de cumin, piment, sel",
+    "steps": "1. Faire revenir l'oignon, l'ail et le poivron. 2. Ajouter la viande et la faire dorer. 3. Ajouter les épices puis les tomates. 4. Laisser mijoter 40 minutes. 5. Ajouter les haricots égouttés et cuire encore 10 minutes."
+  },
+  {
+    "name": "Quesadillas aux poivrons et fromage",
+    "country": "Mexique",
+    "dish_type": "plat",
+    "diet": "végétarien",
+    "ingredients": "4 tortillas de blé, 200 g de fromage râpé, 2 poivrons, 1 oignon, 1 c. à café de cumin, huile, sel",
+    "steps": "1. Émincer les poivrons et l'oignon et les faire revenir avec le cumin. 2. Poser une tortilla dans une poêle, la garnir de fromage et de légumes. 3. Recouvrir d'une seconde tortilla. 4. Cuire 3 minutes de chaque côté jusqu'à ce que le fromage soit fondu. 5. Couper en parts et servir."
+  },
+  {
+    "name": "Poulet tikka masala",
+    "country": "Inde",
+    "dish_type": "plat",
+    "diet": "sans gluten",
+    "ingredients": "600 g de blanc de poulet, 2 yaourts nature, 400 g de tomates concassées, 20 cl de crème, 1 oignon, 3 gousses d'ail, 1 morceau de gingembre, 2 c. à soupe de garam masala, 1 c. à café de curcuma, sel",
+    "steps": "1. Mariner le poulet en cubes dans le yaourt avec la moitié des épices pendant 2 heures. 2. Faire dorer le poulet à la poêle. 3. Faire revenir l'oignon, l'ail et le gingembre. 4. Ajouter le reste des épices puis les tomates et cuire 15 minutes. 5. Ajouter le poulet et la crème et laisser mijoter 10 minutes."
+  },
+  {
+    "name": "Dal de lentilles corail",
+    "country": "Inde",
+    "dish_type": "plat",
+    "diet": "vegan",
+    "ingredients": "250 g de lentilles corail, 1 oignon, 2 tomates, 2 gousses d'ail, 1 c. à café de curcuma, 1 c. à café de cumin, 1 c. à café de gingembre en poudre, 2 c. à soupe d'huile, 75 cl d'eau, sel, coriandre",
+    "steps": "1. Rincer les lentilles. 2. Faire revenir l'oignon, l'ail et les épices dans l'huile. 3. Ajouter les tomates coupées puis les lentilles et l'eau. 4. Cuire 20 minutes en remuant jusqu'à obtenir une texture onctueuse. 5. Saler et parsemer de coriandre."
+  },
+  {
+    "name": "Samosas aux légumes",
+    "country": "Inde",
+    "dish_type": "entrée",
+    "diet": "vegan",
+    "ingredients": "250 g de farine, 6 c. à soupe d'huile, 3 pommes de terre, 100 g de petits pois, 1 oignon, 2 c. à café de garam masala, 1 c. à café de cumin, sel, huile de friture",
+    "steps": "1. Préparer la pâte avec la farine, l'huile, le sel et un peu d'eau puis la laisser reposer 30 minutes. 2. Cuire les pommes de terre en dés et les mélanger avec les petits pois, l'oignon revenu et les épices. 3. Étaler la pâte et découper des demi-cercles. 4. Former des cônes, les garnir et les fermer. 5. Les frire jusqu'à ce qu'ils soient dorés."
+  },
+  {
+    "name": "Gulab jamun",
+    "country": "Inde",
+    "dish_type": "dessert",
+    "diet": "végétarien",
+    "ingredients": "150 g de lait en poudre, 40 g de farine, 1 c. à café de levure chimique, 10 cl de lait, huile ou ghee de friture, 300 g de sucre, 30 cl d'eau, 4 gousses de cardamome",
+    "steps": "1. Mélanger le lait en poudre, la farine et la levure puis ajouter le lait pour former une pâte souple. 2. Former de petites boules lisses. 3. Faire un sirop avec le sucre, l'eau et la cardamome. 4. Frire les boules à feu doux jusqu'à ce qu'elles soient brunes. 5. Les plonger dans le sirop chaud et laisser imbiber 2 heures."
+  },
+  {
+    "name": "Houmous",
+    "country": "Liban",
+    "dish_type": "entrée",
+    "diet": "vegan",
+    "ingredients": "400 g de pois chiches cuits, 3 c. à soupe de tahin, 1 citron, 1 gousse d'ail, 4 c. à soupe d'huile d'olive, 1 c. à café de cumin, sel, paprika",
+    "steps": "1. Égoutter les pois chiches en gardant un peu de leur jus. 2. Les mixer avec le tahin, le jus du citron, l'ail, le cumin et le sel. 3. Ajouter un peu de jus des pois chiches jusqu'à obtenir une crème lisse. 4. Servir avec un filet d'huile d'olive et du paprika."
+  },
+  {
+    "name": "Taboulé libanais",
+    "country": "Liban",
+    "dish_type": "entrée",
+    "diet": "vegan",
+    "ingredients": "4 c. à soupe de boulgour fin, 3 bouquets de persil plat, 1 bouquet de menthe, 4 tomates, 4 oignons nouveaux, 2 citrons, 6 c. à soupe d'huile d'olive, sel",
+    "steps": "1. Faire tremper le boulgour dans le jus de citron pendant 30 minutes. 2. Hacher très finement le persil, la menthe, les tomates et les oignons. 3. Mélanger avec le boulgour. 4. Assaisonner avec l'huile d'olive et le sel. 5. Servir frais."
+  },
+  {
+    "name": "Falafels",
+    "country": "Liban",
+    "dish_type": "plat",
+    "diet": "vegan",
+    "ingredients": "300 g de pois chiches secs, 1 oignon, 3 gousses d'ail, 1 bouquet de persil, 1 bouquet de coriandre, 2 c. à café de cumin, 1 c. à café de bicarbonate, sel, huile de friture",
+    "steps": "1. Faire tremper les pois chiches 12 heures puis les égoutter sans les cuire. 2. Les mixer avec l'oignon, l'ail, les herbes et les épices. 3. Ajouter le bicarbonate et laisser reposer 30 minutes. 4. Former des boulettes. 5. Les frire dans l'huile chaude jusqu'à ce qu'elles soient dorées et croustillantes."
+  },
+  {
+    "name": "Couscous aux sept légumes",
+    "country": "Maroc",
+    "dish_type": "plat",
+    "diet": "vegan",
+    "ingredients": "500 g de semoule moyenne, 3 carottes, 3 navets, 3 courgettes, 200 g de potiron, 200 g de pois chiches cuits, 2 oignons, 400 g de tomates, 2 c. à soupe d'huile d'olive, 1 c. à café de ras el hanout, sel",
+    "steps": "1. Faire revenir les oignons dans l'huile avec les épices. 2. Ajouter les tomates, les légumes coupés en gros morceaux et couvrir d'eau. 3. Cuire 40 minutes à feu doux en ajoutant les pois chiches en fin de cuisson. 4. Réhydrater la semoule avec de l'eau chaude salée, l'égrainer à la fourchette. 5. Servir la semoule avec les légumes et le bouillon."
+  },
+  {
+    "name": "Tajine de poulet aux olives et au citron confit",
+    "country": "Maroc",
+    "dish_type": "plat",
+    "diet": "sans gluten",
+    "ingredients": "4 cuisses de poulet, 2 oignons, 2 gousses d'ail, 100 g d'olives vertes, 1 citron confit, 1 c. à café de gingembre, 1 c. à café de curcuma, 1 pincée de safran, 3 c. à soupe d'huile d'olive, coriandre, sel",
+    "steps": "1. Faire dorer le poulet dans l'huile d'olive avec les oignons émincés et l'ail. 2. Ajouter les épices et un verre d'eau. 3. Couvrir et laisser mijoter 40 minutes. 4. Ajouter les olives et le citron confit coupé en morceaux. 5. Cuire encore 15 minutes et parsemer de coriandre."
+  },
+  {
+    "name": "Salade d'oranges à la cannelle",
+    "country": "Maroc",
+    "dish_type": "dessert",
+    "diet": "vegan",
+    "ingredients": "4 oranges, 1 c. à café de cannelle, 2 c. à soupe de sucre glace, 1 c. à soupe d'eau de fleur d'oranger, quelques feuilles de menthe",
+    "steps": "1. Peler les oranges à vif et les couper en rondelles. 2. Les disposer dans un plat. 3. Arroser d'eau de fleur d'oranger et saupoudrer de sucre glace et de cannelle. 4. Réfrigérer 1 heure et décorer de menthe."
+  },
+  {
+    "name": "Pad thaï aux crevettes",
+    "country": "Thaïlande",
+    "dish_type": "plat",
+    "diet": null,
+    "ingredients": "250 g de nouilles de riz, 200 g de crevettes, 2 œufs, 100 g de germes de soja, 3 oignons nouveaux, 3 c. à soupe de sauce de poisson, 2 c. à soupe de sauce tamarin, 1 c. à soupe de sucre, 50 g de cacahuètes concassées, 1 citron vert, huile",
+    "steps": "1. Faire tremper les nouilles dans l'eau tiède 20 minutes. 2. Faire sauter les crevettes dans un wok huilé. 3. Pousser les crevettes sur le côté et brouiller les œufs. 4. Ajouter les nouilles égouttées, la sauce de poisson, le tamarin et le sucre. 5. Ajouter les germes de soja et les oignons, sauter 2 minutes. 6. Servir avec les cacahuètes et le citron vert."
+  },
+  {
+    "name": "Riz gluant à la mangue",
+    "country": "Thaïlande",
+    "dish_type": "dessert",
+    "diet": "vegan",
+    "ingredients": "250 g de riz gluant, 40 cl de lait de coco, 60 g de sucre, 1/2 c. à café de sel, 2 mangues mûres",
+    "steps": "1. Faire tremper le riz 4 heures puis le cuire à la vapeur pendant 25 minutes. 2. Chauffer le lait de coco avec le sucre et le sel sans faire bouillir. 3. Mélanger le riz chaud avec les trois quarts du lait de coco et laisser reposer 20 minutes. 4. Couper les mangues en tranches. 5. Servir le riz avec la mangue et arroser du reste de lait de coco."
+  }
+]
